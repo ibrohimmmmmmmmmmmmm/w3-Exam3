@@ -1,0 +1,22 @@
+.mySwiper {
+  padding-bottom: 40px;
+}
+
+.swiper-pagination-bullet {
+  background: #444;
+  color: #fff;
+  opacity: 1;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.swiper-pagination-bullet-active {
+  background: #CAFF33;
+  color: black;
+}
+
